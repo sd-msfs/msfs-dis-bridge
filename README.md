@@ -48,7 +48,7 @@ msfs-dis-bridge/
 - **CMake ≥ 3.15**
 - **C++17** compatible compiler (e.g. MSVC 2019+, GCC 9+, Clang 10+)
 - **Git** for cloning and submodules
-- **MSFS 2024 SDK** and **SimConnect SDK** [Installation Guide](https://docs.flightsimulator.com/msfs2024/html/1_Introduction/SDK_Overview.htm?agt=index)
+- **MSFS 2024 SDK** and **SimConnect SDK** [Installation Guide](https://docs.flightsimulator.com/msfs2024/flighting/introduction/sdk-overview/)
 
 
 ## Building
@@ -59,7 +59,7 @@ git clone https://github.com/John-Kilroy/MSFS-DIS-Gateway-.git
 cd MSFS-DIS-Gateway-
 
 # Initialize Open-DIS submodule if needed
-git submodule update --init --recursive extern/open-dis
+git submodule update --init --recursive extern/open-dis-cpp
 ## Or, to initialize all submodules:
 git submodule update --init --recursive
 

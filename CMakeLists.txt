@@ -68,7 +68,7 @@ target_compile_definitions(bridge-core PUBLIC
 target_link_libraries(bridge-core PUBLIC OpenDIS6)
 
 if (WIN32)
-    target_link_libraries(bridge-core PUBLIC ws2_32)
+    target_link_libraries(bridge-core PUBLIC ws2_32 mswsock)
 else()
     find_package(Threads REQUIRED)
     target_link_libraries(bridge-core PUBLIC Threads::Threads)
